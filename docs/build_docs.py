@@ -9,6 +9,7 @@ Uso:
 Dependencias: markdown, pygments  (pip install markdown pygments)
 El PDF se genera con Microsoft Edge en modo headless (no requiere instalar nada).
 """
+import utils.session
 import os
 import re
 import shutil
